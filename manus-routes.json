@@ -1,1 +1,1 @@
-{"routes":[{"path":"/","title":"Start"},{"path":"/restaurants","title":"Restaurant-Tipps"},{"path":"/reservieren","title":"Restaurants und Cafés reservieren"},{"path":"/cafes","title":"Cafés"},{"path":"/events","title":"Events in Hamburg"},{"path":"/karte","title":"Hamburg entdecken"}]}
+{"routes":[{"path":"/","title":"Start"},{"path":"/restaurants","title":"Restaurant-Tipps"},{"path":"/reservieren","title":"Tisch reservieren"},{"path":"/cafes","title":"Cafés"},{"path":"/events","title":"Events in Hamburg"},{"path":"/karte","title":"Hamburg entdecken"}]}
